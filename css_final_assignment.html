@@ -1,0 +1,1462 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0%;
+        padding: 0%;
+      }
+
+      .main {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .main2 {
+        padding: 40px 150px;
+      }
+
+      .header-container {
+        display: grid;
+        grid-template-columns: 0.5fr 1fr 1fr;
+        align-items: center;
+        padding: 20px 70px;
+        gap: 10px;
+        background-color: rgba(255, 255, 255, 0.849);
+        box-sizing: border-box;
+        grid-template-areas: "logo search-bar icons";
+      }
+
+      .logo {
+        margin-left: 20px;
+      }
+
+      .search-bar {
+        position: relative;
+        padding: 12px 28px;
+      }
+
+      .search-info input {
+        width: 800px;
+        background-color: #fbfafa71;
+        color: rgba(0, 0, 0, 0.527);
+        border: 1px solid rgba(0, 0, 0, 0.178);
+      }
+
+      .search-icon1 i {
+        position: absolute;
+        top: 24px;
+        left: 35px;
+      }
+
+      .search-icon2 i {
+        position: absolute;
+        top: 24px;
+        right: 35px;
+      }
+
+      .icons {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        font-size: 25px;
+        text-align: center;
+        align-items: center;
+      }
+
+      .icons :hover {
+        text-decoration: underline;
+      }
+
+      .icons p {
+        font-size: 15px;
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+      }
+
+      .icons img {
+        width: 25px;
+        height: 25px;
+      }
+
+      .logo {
+        grid-area: logo;
+      }
+
+      .logo1 i {
+        display: none;
+      }
+
+      .icons {
+        grid-area: icons;
+      }
+
+      .search-bar {
+        grid-area: search-bar;
+      }
+
+      .line1 {
+        border: 1px solid rgba(199, 196, 196, 0.863);
+      }
+
+      .line2 {
+        border: 1px solid rgba(231, 231, 231, 0.938);
+      }
+
+      .subheader ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        font-family: "Sansation", sans-serif;
+        padding-top: 18px;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+      }
+
+      /* .subheader li {
+             position: relative;
+           } */
+
+      .subheader ul li a {
+        color: rgba(0, 0, 0, 0.877);
+        font-size: 15px;
+        font-weight: 520;
+        text-decoration: none;
+      }
+
+      .subheader ul li :hover {
+        text-decoration: underline;
+        color: purple;
+      }
+
+      /* .subheader .dropdown-menu {
+             display: none;
+             position: absolute;
+             top: 0%;
+             background: rgb(93, 11, 11);
+             padding: 16px;
+           }
+
+           .subheader span:hover~.dropdown-menu {
+             display: block;
+             font-size: 13px;
+             color: #111111;
+           } */
+
+      .location {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        background-color: #fafafa;
+        padding: 15px;
+        color: #1d1d1d;
+      }
+
+      .location i {
+        transition: all 1s ease-in-out;
+      }
+
+      .location i:hover {
+        transform: translate(50px);
+      }
+
+      .banner {
+        position: relative;
+      }
+
+      .banner video {
+        width: 100%;
+        height: auto;
+      }
+
+      .years img {
+        width: 100%;
+      }
+      .years img:hover {
+        transform: scale(1.1);
+      }
+
+      .MenWomen {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin-top: 40px;
+      }
+
+      .menimage img {
+        width: 100%;
+        height: 400px;
+      }
+
+      .womenimage img {
+        width: 100%;
+        height: 400px;
+      }
+
+      .overlay1 {
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        width: 100%;
+        height: 400px;
+        background-color: rgba(0, 0, 0, 0.485);
+      }
+
+      .men {
+        position: relative;
+      }
+
+      .women {
+        position: relative;
+      }
+
+      .menwomeninfo h4 {
+        font-weight: 600;
+        font-size: 40px;
+        letter-spacing: 2px;
+      }
+
+      .menwomeninfo {
+        position: absolute;
+        top: 140px;
+        left: 50px;
+        color: aliceblue;
+        font-family: "Sansation", sans-serif;
+      }
+
+      .menwomeninfo h5:hover {
+        color: greenyellow;
+        text-decoration: underline;
+      }
+
+      .menwomeninfo h4:hover {
+        color: gold;
+      }
+
+      .menwomeninfo h5 {
+        font-size: 20px;
+        letter-spacing: 2px;
+        font-weight: 100;
+      }
+
+      .menwomeninfo span {
+        font-size: 35px;
+        font-style: italic;
+      }
+
+      .menwomeninfo button {
+        padding: 10px 30px;
+        background-color: rgba(183, 178, 178, 0.704);
+        margin-top: 100px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: white;
+        border-color: rgba(203, 203, 203, 0.736);
+      }
+
+      .menwomeninfo button a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .menwomeninfo button :hover {
+        color: #1d1d1d;
+      }
+
+      .circle h4 {
+        text-align: center;
+        font-size: 40px;
+        word-spacing: 2px;
+        font-family: "Sansation", sans-serif;
+        margin-top: 30px;
+        margin-bottom: 30px;
+      }
+
+      .circle h4:hover {
+        color: blueviolet;
+      }
+
+      .circle1 p {
+        font-size: 120%;
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+      }
+
+      .circle1 p a {
+        color: #111111;
+        text-decoration: underline;
+      }
+
+      .circle1 {
+        display: flex;
+        justify-content: space-between;
+        gap: 26px;
+        margin-bottom: 20px;
+      }
+
+      .circle-img img {
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 50%;
+        animation: animate 8s ease-in-out infinite;
+      }
+
+      @keyframes animate {
+         form {
+           transform: rotate(0deg);
+         }
+
+         to {
+           transform: rotate(360deg);
+         }
+       }
+
+      .arrivals {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 20px;
+      }
+
+      .arrivals img {
+        width: 100%;
+        height: auto;
+      }
+
+      .arrivals img:hover {
+        transform: scale(1.1);
+      }
+
+      .new_arrivals h4 {
+        text-align: center;
+        font-size: 40px;
+        word-spacing: 2px;
+        font-family: "Sansation", sans-serif;
+        margin-top: 40px;
+        margin-bottom: 30px;
+      }
+
+      .new_arrivals h4:hover {
+        color: blueviolet;
+      }
+
+      .movement1 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .movement1 video {
+        width: 100%;
+        height: 630px;
+      }
+
+      .movement2 img {
+        width: 100%;
+        height: 300px;
+      }
+      .movement2 video {
+        width: 100%;
+        height: auto;
+      }
+
+      .movement2 img:hover {
+        transform: scale(1.1);
+        border: 1px solid #fafafa;
+        border-radius: 20px;
+      }
+
+      .movement2 {
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+        gap: 30px;
+      }
+
+      .movement h4 {
+        text-align: center;
+        font-size: 40px;
+        word-spacing: 2px;
+        font-family: "Sansation", sans-serif;
+        text-transform: uppercase;
+        margin-top: 40px;
+        margin-bottom: 30px;
+      }
+
+      .movement h4:hover {
+        color: blueviolet;
+      }
+
+      .style1 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        gap: 30px;
+      }
+
+      .style h4 {
+        text-align: center;
+        font-size: 40px;
+        word-spacing: 2px;
+        font-family: "Sansation", sans-serif;
+        text-transform: uppercase;
+        margin-top: 30px;
+        margin-bottom: 30px;
+      }
+
+      .styleinfo {
+        position: relative;
+        padding: 10px;
+        box-sizing: border-box;
+      }
+
+      .style h4:hover {
+        color: blueviolet;
+      }
+
+      .style1 img {
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+        border: 1px solid #111111;
+      }
+
+      .style1 img:hover {
+        transform: scale(1.1);
+      }
+
+      .styleinfo p {
+        position: absolute;
+        bottom: 50px;
+        left: 8px;
+        padding: 10px 50px;
+        text-align: center;
+        background-color: rgba(255, 255, 255, 0.37);
+        border-radius: 30px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+      }
+
+      .collection h4 {
+        text-align: center;
+        font-size: 40px;
+        word-spacing: 2px;
+        font-family: "Sansation", sans-serif;
+        text-transform: uppercase;
+        margin-top: 30px;
+        margin-bottom: 30px;
+      }
+
+      .collection h4:hover {
+        color: blueviolet;
+      }
+
+      .collection1 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+      }
+
+      .collection img {
+        width: 100%;
+        height: auto;
+      }
+
+      .items {
+        display: flex;
+        justify-content: center;
+        padding: 30px;
+        background-color: #f2eeee;
+        gap: 150px;
+        margin-top: 40px;
+        align-items: center;
+        text-align: center;
+      }
+
+      .items img:hover {
+        transform: scale(1.3);
+      }
+
+      .item1 p {
+        font-size: 20px;
+        text-align: center;
+        font-family: "Sansation", sans-serif;
+        text-transform: uppercase;
+        font-weight: 500;
+      }
+
+      .item1 p:hover {
+        color: blueviolet;
+      }
+
+      .login {
+        padding: 80px;
+        background-color: #f2eeee;
+        margin-top: 40px;
+        font-family: "Sansation", sans-serif;
+        text-align: center;
+      }
+
+      .login h5 {
+        font-size: 30px;
+        margin-bottom: 30px;
+      }
+
+      .login h5:hover {
+        transform: scale(1.2);
+      }
+
+      .login button {
+        padding: 15px 40px;
+        background-color: #dda243;
+        color: #212121;
+        text-transform: uppercase;
+        margin-bottom: 30px;
+      }
+
+      .login button:hover {
+        background-color: #fe9800;
+        transform: scale(1.1);
+      }
+
+      .login p {
+        text-decoration: underline;
+      }
+
+      .login p:hover {
+        color: #dda243;
+      }
+
+      .footer-items {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 2fr;
+        gap: 20px;
+      }
+
+      .footer-container {
+        background-color: #111111;
+        color: #f2eeee;
+        padding: 80px 200px;
+      }
+
+      .footer-container a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .footer-container a:hover {
+        color: rgba(255, 255, 255, 0.499);
+        text-decoration: underline;
+      }
+
+      .footer2 span a {
+        text-decoration: underline;
+        color: skyblue;
+      }
+
+      .footer-items h4 {
+        margin-bottom: 25px;
+        font-family: "Montserrat", sans-serif;
+        word-spacing: 2px;
+      }
+
+      footer {
+        margin-top: 40px;
+      }
+
+      .footer-items ul li {
+        list-style: none;
+        margin-bottom: 15px;
+        font-family: "Montserrat", sans-serif;
+        font-size: 13px;
+      }
+
+      .footer-items h4:hover {
+        text-decoration: underline;
+        color: aqua;
+      }
+
+      .footer-items i {
+        display: inline-block;
+        vertical-align: middle;
+        padding: 10px 10px;
+        border: 1px solid black;
+        background-color: rgba(255, 255, 255, 0.218);
+        border-radius: 60px;
+        width: 14px;
+        height: 14px;
+      }
+
+      .footor-app img {
+        width: 100px;
+        height: auto;
+        margin-bottom: 20px;
+      }
+
+      .footor-app img:hover {
+        transform: scale(1.2);
+      }
+
+      .footor-app {
+        display: flex;
+        gap: 10px;
+      }
+
+      .footer2 p {
+        font-size: 17px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+      }
+
+      .footer1 {
+        margin-bottom: 10px;
+      }
+
+      .footer1 h4 {
+        margin-bottom: 20px;
+      }
+
+      .footer1 i {
+        gap: 20px;
+        margin-bottom: 10px;
+      }
+
+      .footer1 i:hover {
+        transform: scale(1.2);
+      }
+
+      .line3 {
+        border: 1px solid rgba(199, 196, 196, 0.311);
+      }
+
+      .footer-websites {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin-top: 20px;
+        align-items: center;
+        font-size: 13px;
+        font-family: "Montserrat", sans-serif;
+      }
+
+      .web-logo {
+        /* display: grid;
+         grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr; */
+        display: flex;
+        justify-content: start;
+        gap: 15px;
+        align-items: center;
+      }
+
+      .main-footer {
+        display: flex;
+        justify-content: end;
+      }
+
+      @media (max-width: 520px) {
+        main {
+          margin: 0%;
+          padding: 0%;
+        }
+
+        .header-container {
+          display: grid;
+          gap: 80px;
+          grid-template-columns: 1fr 1fr 1fr;
+          grid-template-areas: "logo icons search-bar";
+          padding: 0;
+          position: relative;
+          margin-bottom: 20px;
+        }
+        .search-info input {
+          position: relative;
+          padding: 12px 28px;
+        }
+
+        .search-icon1 i {
+          position: absolute;
+          top: 52px;
+          left: 38px;
+        }
+        .search-icon2 i {
+          position: absolute;
+          top: 52px;
+          right: 38px;
+        }
+        .search-info input {
+          width: 320px;
+        }
+        .search-bar {
+          position: absolute;
+          top: 30px;
+          right: 0px;
+        }
+
+        .logo img {
+          width: 100px;
+          height: 100px;
+        }
+
+        .logo1 i {
+          display: block;
+        }
+
+        .logo {
+          display: flex;
+          align-items: center;
+          justify-content: start;
+          gap: 10px;
+        }
+
+        .icons {
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+        }
+
+        .icons .order {
+          display: none;
+        }
+
+        .icons p {
+          display: none;
+        }
+
+        .bannerimg video {
+          width: 100%;
+          height: 100%;
+        }
+
+        .banner {
+          margin-bottom: 20px;
+        }
+
+        .content {
+          display: none;
+        }
+
+        .subheader {
+          display: none;
+        }
+
+        .years img {
+          width: 100%;
+          height: auto;
+        }
+
+        .main2 {
+          padding: 10px 30px;
+        }
+
+        .menimage img {
+          width: 100%;
+          height: 200px;
+        }
+
+        .womenimage img {
+          width: 100%;
+          height: 200px;
+        }
+
+        .overlay1 {
+          width: 100%;
+          height: 200px;
+        }
+
+        .MenWomen {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+
+        .menwomeninfo h4 {
+          font-size: 20px;
+        }
+
+        .menwomeninfo {
+          position: absolute;
+          top: 80px;
+          left: 20px;
+        }
+
+        .menwomeninfo h5 {
+          font-size: 15px;
+        }
+
+        .menwomeninfo span {
+          font-size: 30px;
+        }
+
+        .menwomeninfo button {
+          margin-top: 10px;
+        }
+
+        .circle h4 {
+          font-size: 20px;
+        }
+
+        .circle-img img {
+          width: 90px;
+          height: 90px;
+        }
+
+        .circle1 p {
+          font-size: 12px;
+        }
+
+        .circle1 {
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr;
+          gap: 20px;
+        }
+
+        .circle1 p a {
+          text-decoration: none;
+        }
+
+        .new_arrivals h4 {
+          font-size: 20px;
+        }
+
+        .arrivals {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .movement1 {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+
+        .movement h4 {
+          font-size: 20px;
+        }
+
+        .style1 {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .style h4 {
+          font-size: 20px;
+        }
+
+        .styleinfo p {
+          position: absolute;
+          bottom: 40px;
+          left: 23px;
+          padding: 2px 5px;
+          font-size: 15px;
+        }
+
+        .collection h4 {
+          font-size: 20px;
+        }
+
+        .collection1 {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .collectionimage img {
+          width: 100%;
+          height: auto;
+        }
+
+        .items {
+          padding: 10px;
+          gap: 20px;
+        }
+
+        .item1 p {
+          font-size: 12px;
+        }
+
+        .item1 img {
+          width: 100px;
+          height: 60px;
+        }
+
+        .login h5 {
+          font-size: 15px;
+        }
+
+        .login button {
+          padding: 10px 30px;
+        }
+
+        .footer-items {
+          grid-template-columns: 1fr;
+          padding: 10px 100px;
+        }
+
+        .footer-items {
+          padding: 0%;
+        }
+
+        .footer-websites {
+          grid-template-columns: 1fr;
+          font-size: 10px;
+        }
+
+        .web-logo {
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr 1fr;
+          gap: 5px;
+        }
+
+        .footer1 {
+          display: flex;
+          gap: 10px;
+          align-items: center;
+        }
+        .footer2 p {
+          font-size: 14px;
+        }
+        .footer-items h4 {
+          font-size: 16px;
+          margin-bottom: 20px;
+        }
+        .line3 {
+          margin-top: 10px;
+        }
+        .footer-container {
+          padding: 20px 20px;
+          padding-right: 80px;
+        }
+        .footer-items ul li {
+          font-size: 12px;
+          gap: 10px;
+          color: rgba(255, 255, 255, 0.685);
+        }
+        .footer-container a {
+          color: rgba(255, 255, 255, 0.685);
+        }
+        .footer-container a:hover {
+          color: rgb(255, 2, 2);
+          text-decoration: underline;
+        }
+        .footer-items h4 {
+          word-spacing: normal;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="main">
+      <header>
+        <div class="header-container">
+          <div class="logo">
+            <div class="logo1">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+            <img src="css_assignment/logo/titan.svg" alt="logo" />
+          </div>
+          <div class="search-bar">
+            <div class="search-icon1">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="search-info">
+              <input
+                type="text"
+                id="Search"
+                class="search-bar"
+                placeholder="Search  for watches"
+              />
+            </div>
+            <div class="search-icon2">
+              <i class="fa-solid fa-microphone"></i>
+            </div>
+          </div>
+          <div class="icons">
+            <div class="account">
+              <img src="css_assignment/icons/user.svg" alt="user" />
+              <p>Account</p>
+            </div>
+            <div class="wishlist">
+              <img src="css_assignment/icons/headerWishlist.webp" alt="heart" />
+              <p>Wishlist</p>
+            </div>
+            <div class="cart">
+              <img src="css_assignment/icons/bag.svg" alt="cart" />
+              <p>Cart</p>
+            </div>
+            <div class="order">
+              <img src="css_assignment/icons/order.svg" alt="order" />
+              <p>Track Order</p>
+            </div>
+          </div>
+        </div>
+        <div class="line1"></div>
+        <div class="line2"></div>
+      </header>
+      <div class="subheader">
+        <ul>
+          <!-- <li><span><a href="men.html">Men</a></span>
+          <ul class="dropdown-menu">
+            <li>View All</li>
+            <li>New Arrivals</li>
+            <li>Trending</li>
+            <li>Smart Watches</li>
+          </ul>
+        </li> -->
+          <li><a href="men.html">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="smart.html">Smart Waches</a></li>
+          <li><a href="premium.html">Premium watches</a></li>
+          <li><a href="waches.html">Watches</a></li>
+          <li><a href="international.html">International Brand</a></li>
+          <li><a href="gifting.html">Gifting</a></li>
+          <li><a href="sales.html">sales</a></li>
+          <li><a href="https://sonnet.titan.in/#/login">Watch Service</a></li>
+          <li>
+            <a href="https://www.titan.co.in/titan-grandmaster?lang=en_IN"
+              >More</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div class="location">
+        <img src="css_assignment/icons/location.svg" alt="location_logo" />
+        <p>Select your pincode to check availability</p>
+        <i class="fa-solid fa-arrow-right"></i>
+      </div>
+      <div class="banner">
+        <div class="bannerimg">
+          <video
+            src="css_assignment/video/Titan.mp4"
+            controls
+            loop
+            autoplay
+            muted
+          ></video>
+        </div>
+      </div>
+
+      <div class="main2">
+        <div class="years">
+          <img src="css_assignment/banner/Titan_40.webp" alt="40_yearsjoy" />
+        </div>
+        <div class="MenWomen">
+          <div class="men">
+            <div class="menimage">
+              <img src="css_assignment/image/men-watch.jpg" alt="Men Watch" />
+            </div>
+            <div class="overlay1"></div>
+            <div class="menwomeninfo">
+              <h4>CLASSIC</h4>
+              <h5>TRENDS <span>for you</span></h5>
+              <button><a href="men.html">shop now</a></button>
+            </div>
+          </div>
+          <div class="women">
+            <div class="womenimage">
+              <img
+                src="css_assignment/image/women-watch.jpg"
+                alt="Women Watch"
+              />
+            </div>
+            <div class="overlay1"></div>
+            <div class="menwomeninfo">
+              <h4>CHIC</h4>
+              <h5>TRENDS <span>for you</span></h5>
+              <button><a href="women.html">shop now</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="circle">
+          <h4>THE BEST WAY TO BUY THE PRODUCTS YOU LOVE</h4>
+          <div class="circle1">
+            <div class="circle-img">
+              <img src="css_assignment/image/sale1.webp" alt="sale" />
+              <p><a href="sales.html">Sales</a></p>
+            </div>
+            <div class="circle-img">
+              <img
+                src="css_assignment/image/bestseller.jpg"
+                alt="Bestsellers"
+              />
+              <p><a href="waches.html">Bestsellers</a></p>
+            </div>
+            <div class="circle-img">
+              <img src="css_assignment/image/men.jpg" alt="men" />
+              <p><a href="men.html">Men</a></p>
+            </div>
+            <div class="circle-img">
+              <img src="css_assignment/image/women2.jpg" alt="women" />
+              <p><a href="women.html">Women</a></p>
+            </div>
+            <div class="circle-img">
+              <img src="css_assignment/image/kids.jpg" alt="kids" />
+              <p><a href="kids.html">Kids</a></p>
+            </div>
+            <div class="circle-img">
+              <img src="css_assignment/image/batman1.webp" alt="police" />
+              <p>
+                <a href="police.html">BATMAN x <br />POLICE</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="circle1">
+            <div class="circle-img">
+              <img src="css_assignment/image/couple1.jpg" alt="couple" />
+              <p><a href="couple.html">Couple</a></p>
+            </div>
+            <div class="circle-img">
+              <img
+                src="css_assignment/image/new arrvals.jpg"
+                alt="new arrivals"
+              />
+              <p><a href="international.html">New Arrivals</a></p>
+            </div>
+            <div class="circle-img">
+              <img src="css_assignment/image/raga.jpg" alt="raga" />
+              <p><a href="gifting.html">Raga</a></p>
+            </div>
+            <div class="circle-img">
+              <img src="css_assignment/image/couple2.jpg" alt="luxe" />
+              <p><a href="premium.html">Luxe</a></p>
+            </div>
+            <div class="circle-img">
+              <img src="css_assignment/image/clock.jpg" alt="clock" />
+              <p><a href="clock.html">Clock</a></p>
+            </div>
+            <div class="circle-img">
+              <img src="css_assignment/image/smart.jpg" alt="smart" />
+              <p><a href="smart.html">Smart Waches</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="new_arrivals">
+          <h4>NEW ARRIVALS</h4>
+          <div class="arrivals">
+            <div class="arrivals-img">
+              <a href="premium.html"
+                ><img src="css_assignment/image/arrivals2.webp" alt=""
+              /></a>
+            </div>
+            <div class="arrivals-img">
+              <a href="women.html"
+                ><img src="css_assignment/image/arrivals3.webp" alt=""
+              /></a>
+            </div>
+            <div class="arrivals-img">
+              <a href="couple.html"
+                ><img src="css_assignment/image/arrivals1.jpg" alt=""
+              /></a>
+            </div>
+            <div class="arrivals-img">
+              <a href="men.html"
+                ><img src="css_assignment/image/arrivals4.jpg" alt=""
+              /></a>
+            </div>
+          </div>
+        </div>
+        <div class="movement">
+          <h4>Movement in Time</h4>
+          <div class="movement1">
+            <div class="movementimage">
+              <video
+                src="css_assignment/video/video3.mp4"
+                controls
+                loop
+                autoplay
+                muted
+              ></video>
+            </div>
+            <div class="movement2">
+              <div class="movementimage">
+                <!-- <img src="css_assignment/video/video2.gif" alt="" /> -->
+                <img src="css_assignment/video/gif2.gif" alt="">
+              </div>
+              <div class="movementimage">
+                <img src="css_assignment/video/video2.gif" alt="">
+              </div>
+              <div class="movementimage">
+                <img src="css_assignment/video/gif3.gif" alt="" />
+              </div>
+              <div class="movementimage">
+                <img src="css_assignment/video/gif5.gif" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="style">
+          <h4>Discover Your Style</h4>
+          <div class="style1">
+            <div class="styleimage1">
+              <a href="women.html"
+                ><img src="css_assignment/image/minimal.jpg" alt=""
+              /></a>
+              <div class="styleinfo">
+                <p>Minimal & Chic</p>
+              </div>
+            </div>
+            <div class="styleimage2">
+              <a href="men.html"
+                ><img src="css_assignment/image/bold.jpg" alt=""
+              /></a>
+              <div class="styleinfo">
+                <p>Bold & Edgy</p>
+              </div>
+            </div>
+            <div class="styleimage3">
+              <a href="international.html"
+                ><img src="css_assignment/image/luxe.jpg" alt=""
+              /></a>
+              <div class="styleinfo">
+                <p>Luxe & Classy</p>
+              </div>
+            </div>
+            <div class="styleimage4">
+              <a href="couple.html"
+                ><img src="css_assignment/image/tea_couple.jpg" alt=""
+              /></a>
+              <div class="styleinfo">
+                <p>
+                  Together & <br />
+                  Graceful
+                </p>
+              </div>
+            </div>
+            <div class="styleimage5">
+              <a href="police.html"
+                ><img src="css_assignment/image/sportman.jpeg" alt=""
+              /></a>
+              <div class="styleinfo">
+                <p>
+                  Sporty & <br />
+                  Adventurous
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="collection">
+          <h4>Collection</h4>
+          <div class="collection1">
+            <div class="collectionimage">
+              <img src="css_assignment/image/collection1.jpg" alt="" />
+            </div>
+            <div class="collectionimage">
+              <img src="css_assignment/image/collection2.webp" alt="" />
+            </div>
+            <div class="collectionimage">
+              <img src="css_assignment/image/collection3.webp" alt="" />
+            </div>
+            <div class="collectionimage">
+              <img src="css_assignment/image/collection4.webp" alt="" />
+            </div>
+          </div>
+          <div class="collection1">
+            <div class="collectionimage">
+              <img src="css_assignment/image/collection5.webp" alt="" />
+            </div>
+            <div class="collectionimage">
+              <img src="css_assignment/image/collection6.jpg" alt="" />
+            </div>
+            <div class="collectionimage">
+              <img src="css_assignment/image/collection7.jpg" alt="" />
+            </div>
+            <div class="collectionimage">
+              <img src="css_assignment/image/collection8.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="items">
+        <div class="item1">
+          <img src="css_assignment/icons/Gurantee.svg" alt="" />
+          <p>100% Original</p>
+        </div>
+        <div class="item1">
+          <img src="css_assignment/icons/Return.svg" alt="" />
+          <p>7 Day Return</p>
+        </div>
+        <div class="item1">
+          <img src="css_assignment/icons/Shipping.svg" alt="" />
+          <p>Free Shipping</p>
+        </div>
+      </div>
+      <div class="login">
+        <h5>LOGIN FOR THE BEST EXPERIENCE</h5>
+        <button>login now</button>
+        <p>Create An Account</p>
+      </div>
+    </div>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-items">
+          <div class="collections">
+            <h4>COLLECTIONS</h4>
+            <ul>
+              <li><a href="css_final_assignment.html">Home Page</a></li>
+              <li><a href="police.html">Police Watch</a></li>
+              <li><a href="men.html">Men's Watch</a></li>
+              <li><a href="women.html">Women's Watch</a></li>
+              <li><a href="kids.html">Kid's Watch</a></li>
+              <li><a href="clock.html">Clock</a></li>
+              <li><a href="couple.html">Couple's Watch</a></li>
+              <li><a href="gifting.html">Gift Watch</a></li>
+              <li><a href="international.html">International Watches</a></li>
+              <li><a href="premium.html">Premium Watches</a></li>
+              <li><a href="smart.html">Smart Watches</a></li>
+              <li><a href="sales.html">Sale Watch</a></li>
+              <li><a href="waches.html">Watches</a></li>
+            </ul>
+          </div>
+          <div class="customer-service">
+            <h4>CUSTOMER SERVICE</h4>
+            <ul>
+              <li>
+                <a href="https://www.titan.co.in/titan-grandmaster?lang=en_IN"
+                  >More</a
+                >
+              </li>
+              <li>
+                <a href="https://sonnet.titan.in/#/login">Watch Service</a>
+              </li>
+              <li>
+                <a
+                  href="https://www.titan.co.in/content/payment-options.html?lang=en_IN"
+                  >Payment Options</a
+                >
+              </li>
+              <li>Track Order</li>
+              <li>
+                <a href="https://www.titanencircle.com/">Encircle Program</a>
+              </li>
+              <li>
+                <a href="https://www.titan.co.in/store-locator?lang=en_IN"
+                  >Find Titan World Stores</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="contact-us">
+            <h4>CONTACT US</h4>
+            <ul>
+              <li>1800-266-0123</li>
+              <li>customercare@titan.co.in</li>
+              <li>
+                <a href="https://www.titan.co.in/help-faqs.html?lang=en_IN"
+                  >Help & Contact</a
+                >
+              </li>
+              <li>FAQs</li>
+            </ul>
+          </div>
+          <div class="about-titan">
+            <h4>ABOUT TITAN</h4>
+            <ul>
+              <li>
+                <a
+                  href="https://www.titan.co.in/brand-protection.html?lang=en_IN"
+                  >Brand Protection</a
+                >
+              </li>
+              <li><a href="https://www.titancompany.in/">Corporate</a></li>
+              <li><a href="https://careers.titan.in/in/en">Careers</a></li>
+              <li>
+                <a href="https://www.titan.co.in/blog.html?rms=titan">Blog</a>
+              </li>
+            </ul>
+          </div>
+          <div class="download-app">
+            <h4>Download Titan World App</h4>
+            <div class="footor-app">
+              <div class="app-store">
+                <img src="css_assignment/logo/app store.png" alt="" />
+              </div>
+              <div class="playstore">
+                <img src="css_assignment/logo/google pay.png" alt="" />
+              </div>
+            </div>
+            <div class="footer1">
+              <h4>Follow Us With</h4>
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-x-twitter"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+            <div class="footer2">
+              <p>
+                Want Help?
+                <span
+                  ><a
+                    href="https://api.whatsapp.com/send?phone=916366920144&text=Hi,%20Can%20I%20connect%20with%20Titan%20customer%20care!"
+                    >Click Here</a
+                  ></span
+                >
+                To Chat With Us On
+                <i class="fa-brands fa-whatsapp"></i>
+                Operating Hours: 10:00AM To 10:00PM Monday To Sunday
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="line3"></div>
+        <div class="footer-websites">
+          <div class="web-logo">
+            <div class="web1">
+              <img src="css_assignment/logo/footer1.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer2.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer3.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer4.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer5.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer6.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer7.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer8.svg" alt="" />
+            </div>
+          </div>
+          <div class="main-footer">
+            <p>
+              &#169; 2025 Titan Company Limited. All Rights Reserved.
+              <br />
+              Terms & Conditions | Privacy Policy | Wearable Privacy Policy |
+              Warranty Policy
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

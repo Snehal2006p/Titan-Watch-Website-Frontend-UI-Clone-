@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0%;
+        padding: 0%;
+      }
+
+      .main {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .header-container {
+        display: grid;
+        grid-template-columns: 0.5fr 1fr 1fr;
+        align-items: center;
+        padding: 20px 70px;
+        gap: 10px;
+        background-color: rgba(255, 255, 255, 0.849);
+        box-sizing: border-box;
+        grid-template-areas: "logo search-bar icons";
+      }
+
+      .logo {
+        margin-left: 20px;
+      }
+
+      .search-bar {
+        position: relative;
+        padding: 12px 28px;
+      }
+
+      .search-info input {
+        width: 800px;
+        background-color: #fbfafa71;
+        color: rgba(0, 0, 0, 0.527);
+        border: 1px solid rgba(0, 0, 0, 0.178);
+      }
+
+      .search-icon1 i {
+        position: absolute;
+        top: 24px;
+        left: 35px;
+      }
+
+      .search-icon2 i {
+        position: absolute;
+        top: 24px;
+        right: 35px;
+      }
+
+      .icons {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        font-size: 25px;
+        text-align: center;
+        align-items: center;
+      }
+
+      .icons :hover {
+        text-decoration: underline;
+      }
+
+      .icons p {
+        font-size: 15px;
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+      }
+
+      .icons img {
+        width: 25px;
+        height: 25px;
+      }
+
+      .logo {
+        grid-area: logo;
+      }
+
+      .logo1 i {
+        display: none;
+      }
+
+      .icons {
+        grid-area: icons;
+      }
+
+      .search-bar {
+        grid-area: search-bar;
+      }
+
+      .line1 {
+        border: 1px solid rgba(199, 196, 196, 0.863);
+      }
+
+      .line2 {
+        border: 1px solid rgba(231, 231, 231, 0.938);
+      }
+
+      .subheader ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        font-family: "Sansation", sans-serif;
+        padding-top: 18px;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+      }
+
+      .subheader ul li a {
+        color: rgba(0, 0, 0, 0.877);
+        font-size: 15px;
+        font-weight: 520;
+        text-decoration: none;
+      }
+
+      .subheader ul li :hover {
+        text-decoration: underline;
+        color: purple;
+      }
+
+      .location {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        background-color: #fafafa;
+        padding: 15px;
+        color: #1d1d1d;
+      }
+
+      .location i {
+        transition: all 1s ease-in-out;
+      }
+
+      .location i:hover {
+        transform: translate(50px);
+      }
+
+      .banner {
+        position: relative;
+        margin-bottom: 30px;
+      }
+
+      .banner img {
+        width: 100%;
+        height: 200px;
+      }
+
+      .grid1 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        padding: 30px 80px;
+        gap: 40px;
+        text-align: left;
+        font-size: 17px;
+        background-color: rgba(188, 216, 227, 0.734);
+      }
+
+      .grid1 img {
+        width: 300px;
+        height: auto;
+      }
+
+      .grid1 p {
+        font-family: "Sansation", sans-serif;
+        text-align: left;
+        color: rgba(0, 0, 0, 0.567);
+      }
+
+      .grid1 span {
+        text-decoration: line-through;
+        font-size: 18px;
+        color: rgba(0, 0, 0, 0.829);
+      }
+
+      .grid1 h5 {
+        color: black;
+        font-size: 22px;
+      }
+
+      .grid1 h6 {
+        padding: 6px 15px;
+        border: 1px solid black;
+        border-radius: 30px;
+        width: 37px;
+        text-align: center;
+        font-size: 15px;
+      }
+
+      .grid1 i {
+        color: rgb(255, 196, 0);
+      }
+
+      .menimg:hover {
+        border: 1px solid black;
+        border-radius: 20px;
+      }
+
+      .menimg:hover img {
+        transform: scale(1.1);
+      }
+
+      .menimg {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .grid1 img {
+        width: 300px;
+        height: 100%l;
+      }
+
+      .menimg img {
+        width: 100%;
+        height: auto;
+      }
+
+      .one {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .backphoto img hover {
+        transform: scale(1.2);
+      }
+
+      .backphoto {
+        padding: 60px 100px;
+        text-align: center;
+      }
+
+      .backphoto img {
+        width: 100%;
+        height: auto;
+      }
+
+      .backphoto h4 {
+        font-size: 30px;
+        font-family: "Montserrat", sans-serif;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+      }
+
+      .backphoto h4:hover {
+        color: rgb(131, 112, 216);
+        text-decoration: underline;
+      }
+
+      .backphoto p {
+        font-size: 18px;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        margin-bottom: 30px;
+        color: rgba(0, 0, 0, 0.612);
+      }
+
+      .items {
+        display: flex;
+        justify-content: center;
+        padding: 30px;
+        background-color: #f2eeee;
+        gap: 150px;
+        margin-top: 40px;
+        align-items: center;
+        text-align: center;
+      }
+
+      .items img:hover {
+        transform: scale(1.3);
+      }
+
+      .item1 p {
+        font-size: 20px;
+        text-align: center;
+        font-family: "Sansation", sans-serif;
+        text-transform: uppercase;
+        font-weight: 500;
+      }
+
+      .item1 p:hover {
+        color: blueviolet;
+      }
+
+      .login {
+        padding: 80px;
+        background-color: #f2eeee;
+        margin-top: 40px;
+        font-family: "Sansation", sans-serif;
+        text-align: center;
+      }
+
+      .login h5 {
+        font-size: 30px;
+        margin-bottom: 30px;
+      }
+
+      .login h5:hover {
+        transform: scale(1.2);
+      }
+
+      .login button {
+        padding: 15px 40px;
+        background-color: #dda243;
+        color: #212121;
+        text-transform: uppercase;
+        margin-bottom: 30px;
+      }
+
+      .login button:hover {
+        background-color: #fe9800;
+        transform: scale(1.1);
+      }
+
+      .login p {
+        text-decoration: underline;
+      }
+
+      .login p:hover {
+        color: #dda243;
+      }
+
+      .footer-items {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 2fr;
+        gap: 20px;
+      }
+
+      .footer-container {
+        background-color: #111111;
+        color: #f2eeee;
+        padding: 80px 200px;
+      }
+
+      .footer-container a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .footer-container a:hover {
+        color: rgba(255, 255, 255, 0.499);
+        text-decoration: underline;
+      }
+
+      .footer2 span a {
+        text-decoration: underline;
+        color: skyblue;
+      }
+
+      .footer-items h4 {
+        margin-bottom: 25px;
+        font-family: "Montserrat", sans-serif;
+        word-spacing: 2px;
+      }
+
+      footer {
+        margin-top: 40px;
+      }
+
+      .footer-items ul li {
+        list-style: none;
+        margin-bottom: 15px;
+        font-family: "Montserrat", sans-serif;
+        font-size: 13px;
+      }
+
+      .footer-items h4:hover {
+        text-decoration: underline;
+        color: aqua;
+      }
+
+      .footer-items i {
+        display: inline-block;
+        vertical-align: middle;
+        padding: 10px 10px;
+        border: 1px solid black;
+        background-color: rgba(255, 255, 255, 0.218);
+        border-radius: 60px;
+        width: 14px;
+        height: 14px;
+      }
+
+      .footor-app img {
+        width: 100px;
+        height: auto;
+        margin-bottom: 20px;
+      }
+
+      .footor-app img:hover {
+        transform: scale(1.2);
+      }
+
+      .footor-app {
+        display: flex;
+        gap: 10px;
+      }
+
+      .footer2 p {
+        font-size: 17px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+      }
+
+      .footer1 {
+        margin-bottom: 10px;
+      }
+
+      .footer1 h4 {
+        margin-bottom: 20px;
+      }
+
+      .footer1 i {
+        gap: 20px;
+        margin-bottom: 10px;
+      }
+
+      .footer1 i:hover {
+        transform: scale(1.2);
+      }
+
+      .line3 {
+        border: 1px solid rgba(199, 196, 196, 0.311);
+      }
+
+      .footer-websites {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin-top: 20px;
+        align-items: center;
+        font-size: 13px;
+        font-family: "Montserrat", sans-serif;
+      }
+
+      .web-logo {
+        /* display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr; */
+        display: flex;
+        justify-content: start;
+        gap: 15px;
+        align-items: center;
+      }
+
+      .main-footer {
+        display: flex;
+        justify-content: end;
+      }
+
+      @media (max-width: 520px) {
+        main {
+          margin: 0%;
+          padding: 0%;
+        }
+
+        .header-container {
+          display: grid;
+          gap: 80px;
+          grid-template-columns: 1fr 1fr 1fr;
+          grid-template-areas: "logo icons search-bar";
+          padding: 0;
+          position: relative;
+          margin-bottom: 20px;
+        }
+        .search-info input {
+          position: relative;
+          padding: 12px 28px;
+        }
+
+        .search-icon1 i {
+          position: absolute;
+          top: 52px;
+          left: 38px;
+        }
+        .search-icon2 i {
+          position: absolute;
+          top: 52px;
+          right: 38px;
+        }
+        .search-info input {
+          width: 320px;
+        }
+        .search-bar {
+          position: absolute;
+          top: 30px;
+          right: 0px;
+        }
+
+        .logo img {
+          width: 100px;
+          height: 100px;
+        }
+
+        .logo1 i {
+          display: block;
+        }
+
+        .logo {
+          display: flex;
+          align-items: center;
+          justify-content: start;
+          gap: 10px;
+        }
+
+        .icons {
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+        }
+        .icons .order {
+          display: none;
+        }
+
+        .icons p {
+          display: none;
+        }
+
+        .bannerimg img {
+          width: 100%;
+          height: 100%;
+        }
+
+        .banner {
+          margin-bottom: 20px;
+        }
+
+        .content {
+          display: none;
+        }
+
+        .subheader {
+          display: none;
+        }
+
+        .items {
+          padding: 10px;
+          gap: 20px;
+        }
+
+        .item1 p {
+          font-size: 12px;
+        }
+
+        .item1 img {
+          width: 100px;
+          height: 60px;
+        }
+
+        .login h5 {
+          font-size: 15px;
+        }
+
+        .login button {
+          padding: 10px 30px;
+        }
+
+        .footer-items {
+          grid-template-columns: 1fr;
+          padding: 10px 100px;
+        }
+
+        .footer-items ul li {
+          font-size: 15px;
+        }
+
+        .footer-items {
+          padding: 0%;
+        }
+
+        .footer-websites {
+          grid-template-columns: 1fr;
+        }
+
+        .web-logo {
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr;
+          gap: 15px;
+        }
+
+        .grid1 {
+          grid-template-columns: 1fr 1fr;
+          padding: 10px 20px;
+          gap: 20px;
+        }
+
+        .backphoto img {
+          width: 100%;
+          height: 100%;
+        }
+
+        .backphoto {
+          padding: 20px 30px;
+        }
+
+        .backphoto h4 {
+          font-size: 26px;
+        }
+        .footer-websites {
+          grid-template-columns: 1fr;
+          font-size: 10px;
+        }
+
+        .web-logo {
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr 1fr;
+          gap: 5px;
+        }
+
+        .footer1 {
+          display: flex;
+          gap: 10px;
+          align-items: center;
+        }
+        .footer2 p {
+          font-size: 14px;
+        }
+        .footer-items h4 {
+          font-size: 16px;
+          margin-bottom: 20px;
+        }
+        .line3 {
+          margin-top: 10px;
+        }
+        .footer-container {
+          padding: 20px 20px;
+          padding-right: 80px;
+        }
+        .footer-items ul li {
+          font-size: 12px;
+          gap: 10px;
+          color: rgba(255, 255, 255, 0.685);
+        }
+        .footer-container a {
+          color: rgba(255, 255, 255, 0.685);
+        }
+        .footer-container a:hover {
+          color: rgb(255, 2, 2);
+          text-decoration: underline;
+        }
+        .footer-items h4 {
+          word-spacing: normal;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="logo">
+          <img src="css_assignment/logo/titan.svg" alt="logo" />
+        </div>
+        <div class="search-bar">
+          <div class="search-icon1">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+          <div class="search-info">
+            <input
+              type="text"
+              id="Search"
+              class="search-bar"
+              placeholder="Search  for watches"
+            />
+          </div>
+          <div class="search-icon2">
+            <i class="fa-solid fa-microphone"></i>
+          </div>
+        </div>
+        <div class="icons">
+          <div class="account">
+            <img src="css_assignment/icons/user.svg" alt="user" />
+            <p>Account</p>
+          </div>
+          <div class="wishlist">
+            <img src="css_assignment/icons/headerWishlist.webp" alt="heart" />
+            <p>Wishlist</p>
+          </div>
+          <div class="cart">
+            <img src="css_assignment/icons/bag.svg" alt="cart" />
+            <p>Cart</p>
+          </div>
+          <div class="order">
+            <img src="css_assignment/icons/order.svg" alt="order" />
+            <p>Track Order</p>
+          </div>
+        </div>
+      </div>
+      <div class="line1"></div>
+      <div class="line2"></div>
+    </header>
+    <div class="subheader">
+      <ul>
+        <li><a href="men.html">Men</a></li>
+        <li><a href="women.html">Women</a></li>
+        <li><a href="smart.html">Smart Waches</a></li>
+        <li><a href="premium.html">Premium watches</a></li>
+        <li><a href="waches.html">Watches</a></li>
+        <li><a href="international.html">International Brand</a></li>
+        <li><a href="gifting.html">Gifting</a></li>
+        <li><a href="sales.html">sales</a></li>
+        <li><a href="service.html">Watch Service</a></li>
+        <li><a href="more.html">More</a></li>
+      </ul>
+    </div>
+    <div class="location">
+      <img src="css_assignment/icons/location.svg" alt="location_logo" />
+      <p>Select your pincode to check availability</p>
+      <i class="fa-solid fa-arrow-right"></i>
+    </div>
+    <div class="banner">
+      <div class="bannerimg">
+        <img src="css_assignment/image/international1.webp" alt="banner" />
+      </div>
+    </div>
+
+    <div class="watches">
+      <div class="grid1">
+        <div class="men">
+          <div class="menimg">
+            <img src="css_assignment/image/international2.webp" alt="" />
+          </div>
+          <div class="gridinfo">
+            <h6>4.4<i class="fa-solid fa-star"></i></h6>
+            <div class="one">
+              <h5>Titan</h5>
+              Men's Watch
+            </div>
+            <p>Tommy Hilfiger Grey Dial Quartz Analog Watch for Men</p>
+            <h5>&#x20B9;7,572 <span>&#x20B9;19,765</span></h5>
+          </div>
+        </div>
+        <div class="men">
+          <div class="menimg">
+            <img src="css_assignment/image/international3.webp" alt="" />
+          </div>
+          <div class="gridinfo">
+            <h6>4.5<i class="fa-solid fa-star"></i></h6>
+            <div class="one">
+              <h5>Titan</h5>
+              Men's Watch
+            </div>
+            <p>Kenneth Cole Automatic White Dial Leather Strap Watch For Men</p>
+            <h5>&#x20B9;23,625 <span>&#x20B9;25,765</span></h5>
+          </div>
+        </div>
+        <div class="men">
+          <div class="menimg">
+            <img src="css_assignment/image/international4.webp" alt="" />
+          </div>
+          <div class="gridinfo">
+            <h6>4.3<i class="fa-solid fa-star"></i></h6>
+            <div class="one">
+              <h5>Titan</h5>
+              Police Watch
+            </div>
+            <p>
+              Police Multifunction Black Dial Black Color Silicone Strap Watch
+              For Men
+            </p>
+            <h5>&#x20B9;23,425 <span>&#x20B9;28,965</span></h5>
+          </div>
+        </div>
+        <div class="men">
+          <div class="menimg">
+            <img src="css_assignment/image/international5.webp" alt="" />
+          </div>
+          <div class="gridinfo">
+            <h6>4.6<i class="fa-solid fa-star"></i></h6>
+            <div class="one">
+              <h5>Titan</h5>
+              Men's Watch
+            </div>
+            <p>
+              Tommy Hilfiger Quartz Multifunction Grey dial Stainless Steel
+              Strap Watch for Men
+            </p>
+            <h5>&#x20B9;17,825 <span>&#x20B9;20,765</span></h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid1">
+        <div class="men">
+          <div class="menimg">
+            <img src="css_assignment/image/international6.webp" alt="" />
+          </div>
+          <div class="gridinfo">
+            <h6>4.7<i class="fa-solid fa-star"></i></h6>
+            <div class="one">
+              <h5>Titan</h5>
+              Women's Watch
+            </div>
+            <p>
+              Kenneth Cole Quartz Analog Rose Gold Dial Stainless Steel Strap
+              Watch for Women
+            </p>
+            <h5>&#x20B9;13,995 <span>&#x20B9;18,765</span></h5>
+          </div>
+        </div>
+        <div class="men">
+          <div class="menimg">
+            <img src="css_assignment/image/international7.webp" alt="" />
+          </div>
+          <div class="gridinfo">
+            <h6>4.3<i class="fa-solid fa-star"></i></h6>
+            <div class="one">
+              <h5>Titan</h5>
+              Women's Watch
+            </div>
+            <p>
+              Kenneth Cole Quartz Multifunction Rose Gold Dial Stainless Steel
+              Strap Watch for Women
+            </p>
+            <h5>&#x20B9;8,967 <span>&#x20B9;13,765</span></h5>
+          </div>
+        </div>
+        <div class="men">
+          <div class="menimg">
+            <img src="css_assignment/image/international8.webp" alt="" />
+          </div>
+          <div class="gridinfo">
+            <h6>4.3<i class="fa-solid fa-star"></i></h6>
+            <div class="one">
+              <h5>Titan</h5>
+              Men's Watch
+            </div>
+            <p>Tommy Hilfiger Grey Dial Quartz Analog Watch for Men</p>
+            <h5>&#x20B9;10,725 <span>&#x20B9;11,999</span></h5>
+          </div>
+        </div>
+        <div class="men">
+          <div class="menimg">
+            <img src="css_assignment/image/international9.webp" alt="" />
+          </div>
+          <div class="gridinfo">
+            <h6>4.5<i class="fa-solid fa-star"></i></h6>
+            <div class="one">
+              <h5>Titan</h5>
+              Women's Watch
+            </div>
+            <p>
+              Kenneth Cole Quartz Analog White Dial Stainless Steel Strap Watch
+              for Women
+            </p>
+            <h5>&#x20B9;14,625 <span>&#x20B9;18,999</span></h5>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="backphoto">
+      <h4>
+        Chic, Classic, and Cosmopolitan: Explore International Watch Brands
+      </h4>
+      <p>
+        When it comes to accessorising with style, sophistication, and
+        practicality, a watch is an essential companion. At Titan, we understand
+        the significance of a timepiece – it’s not just about telling time but
+        about making a statement. Our curated collection of international brand
+        watches offers an exciting variety for those seeking high-quality
+        timepieces from around the world. Whether you're looking for a watch for
+        men or a stylish timepiece for women, Titan brings you the best watches
+        from well-known global brands, all in one place.
+      </p>
+      <img src="css_assignment/image/international.webp" alt="" />
+    </div>
+    <div class="items">
+      <div class="item1">
+        <img src="css_assignment/icons/Gurantee.svg" alt="" />
+        <p>100% Original</p>
+      </div>
+      <div class="item1">
+        <img src="css_assignment/icons/Return.svg" alt="" />
+        <p>7 Day Return</p>
+      </div>
+      <div class="item1">
+        <img src="css_assignment/icons/Shipping.svg" alt="" />
+        <p>Free Shipping</p>
+      </div>
+    </div>
+    <div class="login">
+      <h5>LOGIN FOR THE BEST EXPERIENCE</h5>
+      <button>login now</button>
+      <p>Create An Account</p>
+    </div>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-items">
+          <div class="collections">
+            <h4>COLLECTIONS</h4>
+            <ul>
+              <li><a href="css_final_assignment.html">Home Page</a></li>
+              <li><a href="police.html">Police Watch</a></li>
+              <li><a href="men.html">Men's Watch</a></li>
+              <li><a href="women.html">Women's Watch</a></li>
+              <li><a href="kids.html">Kid's Watch</a></li>
+              <li><a href="clock.html">Clock</a></li>
+              <li><a href="couple.html">Couple's Watch</a></li>
+              <li><a href="gifting.html">Gift Watch</a></li>
+              <li><a href="international.html">International Watches</a></li>
+              <li><a href="premium.html">Premium Watches</a></li>
+              <li><a href="smart.html">Smart Watches</a></li>
+              <li><a href="sales.html">Sale Watch</a></li>
+              <li><a href="waches.html">Watches</a></li>
+            </ul>
+          </div>
+          <div class="customer-service">
+            <h4>CUSTOMER SERVICE</h4>
+            <ul>
+              <li>
+                <a href="https://www.titan.co.in/titan-grandmaster?lang=en_IN"
+                  >More</a
+                >
+              </li>
+              <li>
+                <a href="https://sonnet.titan.in/#/login">Watch Service</a>
+              </li>
+              <li>
+                <a
+                  href="https://www.titan.co.in/content/payment-options.html?lang=en_IN"
+                  >Payment Options</a
+                >
+              </li>
+              <li>Track Order</li>
+              <li>
+                <a href="https://www.titanencircle.com/">Encircle Program</a>
+              </li>
+              <li>
+                <a href="https://www.titan.co.in/store-locator?lang=en_IN"
+                  >Find Titan World Stores</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="contact-us">
+            <h4>CONTACT US</h4>
+            <ul>
+              <li>1800-266-0123</li>
+              <li>customercare@titan.co.in</li>
+              <li>
+                <a href="https://www.titan.co.in/help-faqs.html?lang=en_IN"
+                  >Help & Contact</a
+                >
+              </li>
+              <li>FAQs</li>
+            </ul>
+          </div>
+          <div class="about-titan">
+            <h4>ABOUT TITAN</h4>
+            <ul>
+              <li>
+                <a
+                  href="https://www.titan.co.in/brand-protection.html?lang=en_IN"
+                  >Brand Protection</a
+                >
+              </li>
+              <li><a href="https://www.titancompany.in/">Corporate</a></li>
+              <li><a href="https://careers.titan.in/in/en">Careers</a></li>
+              <li>
+                <a href="https://www.titan.co.in/blog.html?rms=titan">Blog</a>
+              </li>
+            </ul>
+          </div>
+          <div class="download-app">
+            <h4>Download Titan World App</h4>
+            <div class="footor-app">
+              <div class="app-store">
+                <img src="css_assignment/logo/app store.png" alt="" />
+              </div>
+              <div class="playstore">
+                <img src="css_assignment/logo/google pay.png" alt="" />
+              </div>
+            </div>
+            <div class="footer1">
+              <h4>Follow Us With</h4>
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-x-twitter"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+            <div class="footer2">
+              <p>
+                Want Help?
+                <span
+                  ><a
+                    href="https://api.whatsapp.com/send?phone=916366920144&text=Hi,%20Can%20I%20connect%20with%20Titan%20customer%20care!"
+                    >Click Here</a
+                  ></span
+                >
+                To Chat With Us On
+                <i class="fa-brands fa-whatsapp"></i>
+                Operating Hours: 10:00AM To 10:00PM Monday To Sunday
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="line3"></div>
+        <div class="footer-websites">
+          <div class="web-logo">
+            <div class="web1">
+              <img src="css_assignment/logo/footer1.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer2.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer3.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer4.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer5.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer6.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer7.svg" alt="" />
+            </div>
+            <div class="web1">
+              <img src="css_assignment/logo/footer8.svg" alt="" />
+            </div>
+          </div>
+          <div class="main-footer">
+            <p>
+              &#169; 2025 Titan Company Limited. All Rights Reserved.
+              <br />
+              Terms & Conditions | Privacy Policy | Wearable Privacy Policy |
+              Warranty Policy
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
